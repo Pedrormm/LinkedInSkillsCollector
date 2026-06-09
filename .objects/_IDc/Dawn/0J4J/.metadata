@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge",
+  "Type": "Screen",
+  "Id": "0J4JwQfwREmmSsS1AHJFeQ",
+  "Reference": "HX6moZI170i5hjIG3ssZag/0J4JwQfwREmmSsS1AHJFeQ",
+  "ParentRef": "HX6moZI170i5hjIG3ssZag/DawnyHkVLka3sNh09tZCXw",
+  "Created": "2026-06-09T03:33:29.3080953Z",
+  "Updated": "2026-06-09T03:33:29.3080953Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

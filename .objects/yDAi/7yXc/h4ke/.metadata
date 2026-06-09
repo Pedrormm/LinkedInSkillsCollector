@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Feed  LinkedIn",
+  "Type": "Screen",
+  "Id": "h4keUw8t5UeyID3wuoe7Aw",
+  "Reference": "HX6moZI170i5hjIG3ssZag/h4keUw8t5UeyID3wuoe7Aw",
+  "ParentRef": "HX6moZI170i5hjIG3ssZag/7yXcUs68akmjk0YbLA-zYA",
+  "Created": "2026-06-09T03:24:34.1993657Z",
+  "Updated": "2026-06-09T03:24:34.1993657Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

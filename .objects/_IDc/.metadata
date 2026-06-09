@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge",
+  "Type": "App",
+  "Id": "_IDc0LXLRkuztl73jzhs7A",
+  "Reference": "HX6moZI170i5hjIG3ssZag/_IDc0LXLRkuztl73jzhs7A",
+  "Created": "2026-06-09T03:33:28.6609436Z",
+  "Updated": "2026-06-09T03:33:28.6609436Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

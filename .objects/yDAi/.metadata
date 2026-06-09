@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome Feed  LinkedIn",
+  "Type": "App",
+  "Id": "yDAilUMyk0eF3TsSe7e3sw",
+  "Reference": "HX6moZI170i5hjIG3ssZag/yDAilUMyk0eF3TsSe7e3sw",
+  "Created": "2026-06-09T03:24:33.8092726Z",
+  "Updated": "2026-06-09T03:24:33.8092726Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

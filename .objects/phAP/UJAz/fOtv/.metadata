@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome LinkedIn",
+  "Type": "Screen",
+  "Id": "fOtvB-gagkqbxEvydvWfXw",
+  "Reference": "HX6moZI170i5hjIG3ssZag/fOtvB-gagkqbxEvydvWfXw",
+  "ParentRef": "HX6moZI170i5hjIG3ssZag/UJAzHEBbN02VZzmBi6AdEQ",
+  "Created": "2026-06-09T03:45:53.338722Z",
+  "Updated": "2026-06-09T03:45:53.338722Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

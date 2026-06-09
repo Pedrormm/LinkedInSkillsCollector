@@ -1,0 +1,6 @@
+{
+  "Name": "LinkedInSkillsCollector",
+  "ProjectType": "Process",
+  "Description": "Collects public LinkedIn skills and tools for given names and stores the results in an Excel file",
+  "MainFile": "Main.xaml"
+}

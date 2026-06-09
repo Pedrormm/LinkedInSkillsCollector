@@ -1,0 +1,14 @@
+﻿{
+  "Name": "LinkedIn Log In or Sig…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "PBaMixixgEy-AFd0j5BtRw",
+  "Reference": "HX6moZI170i5hjIG3ssZag/PBaMixixgEy-AFd0j5BtRw",
+  "ParentRef": "HX6moZI170i5hjIG3ssZag/h4keUw8t5UeyID3wuoe7Aw",
+  "Created": "2026-06-09T03:39:45.9305185Z",
+  "Updated": "2026-06-09T03:39:45.9305185Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

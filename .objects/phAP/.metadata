@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome LinkedIn",
+  "Type": "App",
+  "Id": "phAPCXb0WEmaE0QB1g01OQ",
+  "Reference": "HX6moZI170i5hjIG3ssZag/phAPCXb0WEmaE0QB1g01OQ",
+  "Created": "2026-06-09T03:45:53.2463727Z",
+  "Updated": "2026-06-09T03:45:53.2463727Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
